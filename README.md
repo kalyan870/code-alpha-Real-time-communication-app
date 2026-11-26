@@ -15,3 +15,10 @@ The project description covers authentication, messaging, live chat, and respons
 ## Reproducibility
 
 Add the client/server code, real-time transport configuration, secret-free environment example, and deployment steps. Document message persistence and access controls before presenting the service as suitable for private conversations.
+
+## Architecture
+
+
+![code-alpha-Real-time-communication-app architecture map](docs/images/code-alpha-real-time-communication-app-architecture.png)
+
+[Architecture notes](docs/architecture.md) · [Editable SVG](docs/images/code-alpha-real-time-communication-app-architecture.svg)
