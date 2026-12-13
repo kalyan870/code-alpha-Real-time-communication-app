@@ -1,5 +1,7 @@
 # CodeAlpha Real-Time Communication App — Project Showcase
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Fcode-alpha-Real-time-communication-app-181717?style=flat-square&logo=github)](https://github.com/kalyan870/code-alpha-Real-time-communication-app) [![Primary language](https://img.shields.io/badge/Primary%20language--2563eb?style=flat-square)](https://github.com/kalyan870/code-alpha-Real-time-communication-app) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://ca-comm-app-v2.vercel.app/login)
+
 <p align="center"><strong>A communication-platform showcase with a recorded demo and saved browser-page capture.</strong></p>
 
 The original repository description lists a [hosted login page](https://ca-comm-app-v2.vercel.app/login); hosting status may change. This repository contains demo media and a page capture, but not the application source or installation instructions.
