@@ -6,6 +6,12 @@
 
 The original repository description lists a [hosted login page](https://ca-comm-app-v2.vercel.app/login); hosting status may change. This repository contains demo media and a page capture, but not the application source or installation instructions.
 
+## Live preview
+
+![Live screenshot of CodeAlpha Real-Time Communication App — Project Showcase](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://ca-comm-app-v2.vercel.app/login)
+
 ## Project brief
 
 The project description covers authentication, messaging, live chat, and responsive screens. Those are goals from the original summary, not verified code behavior in this repository.
