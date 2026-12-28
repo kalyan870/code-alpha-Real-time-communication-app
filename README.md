@@ -8,7 +8,7 @@
 <!-- live-demo:end -->
 
 
-[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Fcode-alpha-Real-time-communication-app-181717?style=flat-square&logo=github)](https://github.com/kalyan870/code-alpha-Real-time-communication-app) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://ca-comm-app-v2.vercel.app/login)
+[![GitHub repository](https://img.shields.io/static/v1?label=GitHub&message=kalyan870%2Fcode-alpha-Real-time-communication-app&color=181717&style=flat-square&logo=github)](https://github.com/kalyan870/code-alpha-Real-time-communication-app) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://ca-comm-app-v2.vercel.app/login)
 
 <p align="center"><strong>A communication-platform showcase with a recorded demo and saved browser-page capture.</strong></p>
 
